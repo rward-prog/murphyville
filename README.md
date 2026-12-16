@@ -10,6 +10,13 @@ A classic top-down city builder. Starts in 1900.
 - Fixed: streets with avenue sections, bridges or jammed roads no longer look cut off from shops and factories
 - Transit (Drop 2C): Bus stop and Bus route tools (from 1910): build stops on roads, then tap stops in order to plan a route; buses run it. Bike lanes and toll booths on roads. Budget screen: toll price slider, a carpool program switch, riders and money, and a list of routes you can remove. A Transit layer shows routes, stop walking range, bike lanes and tolls. Buses and cyclists take cars off the road
 - Cut-off streets: if homes say they have road access but no road path to a job, Query now finds the gap, flashes a red GAP marker on the map and offers a Connect these roads button
+- Money is tighter: services and power plants cost real money every month, city hall costs grow with population, and the Budget screen shows every dollar in and out by category. Murphy warns you about deficits. (In a 4,000-person test town: no services spent about half of income, a typical set of services about 85%, and over-building services lost money.)
+- Police cars patrol from each police station (they favor high-crime streets and sometimes flash their lights). Each fire station has a fire truck that waits, takes practice drives, and races to fires with flashing lights and sprays water until the fire is out. A fire now burns at least two months unless a truck is on scene
+- Bus route lines are hidden by default: they show in the Traffic and Transit layers, and while you plan a route
+- Buses follow the road lane with smooth turns at corners, and route planning only lets you pick stops that are connected by road (the pink preview follows the real roads)
+- Power and water are scarce: demand is about 2.5x higher and grows with the years (more gadgets and air conditioning). A 4,700-person town in 1950 needs about 3 coal plants. The top bar shows how much is USED (for example 93% used), turning yellow at 85% and red at 100%, and Murphy warns you before you run out
+- Power and water buildings wear out: after 25 years (power) or 30 years (water) they lose output, down to 50% or 60%. Use Query on one to rebuild it for half its build cost
+- Factories no longer need a minimum land value to be built or to grow (they like cheap land). Homes and shops still do
 - 96 x 96 map from a seed (type a seed to share a map, or leave blank for random)
 - Roads (avenues unlock 1920, bridges over water $40), zoning (homes, shops, factories), power lines (strict rules: empty zones and roads do not carry power), coal plant (gas plant unlocks 1940), water pumps, towers and pipes
 - Taxes by zone type and a budget screen
